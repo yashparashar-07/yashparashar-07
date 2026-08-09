@@ -64,8 +64,7 @@ Building web applications using **Python, Django, REST APIs and MySQL**.
 
 ## 📄 Resume
 
-**[View My Resume](YOUR_RESUME_LINK)**
-
+[View My Resume](https://github.com/yashparashar-07/resume)
 ---
 
 ## 🌐 Languages
