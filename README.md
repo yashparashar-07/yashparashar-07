@@ -54,8 +54,10 @@
 
 ## 📂 Projects
 
-### 🔹 Smart Tour & Travelling Management System
-A web-based tour and travelling management system developed using **Python and Django**, designed to help users explore travel destinations, manage tour-related information, and simplify the travel planning process.
+### 🔹 DigiWallet
+DigiWallet allows students to manage their digital wallet and perform transactions within a controlled ecosystem.
+
+The system provides different dashboards and functionalities for students, parents, schools, and vendors, making it easier to manage digital payments and transactions.
 
 ### 🔹 Django Web Development Projects
 Building web applications using **Python, Django, REST APIs and MySQL**.
