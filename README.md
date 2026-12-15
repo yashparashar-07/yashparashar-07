@@ -73,7 +73,7 @@ Building web applications using **Python, Django, REST APIs and MySQL**.
 
 - 🇬🇧 English
 - 🇮🇳 Marathi
-- 🇯🇵 Japanese — Learning (JLPT N5)
+- 🇯🇵 Japanese —JLPT N5 Certified 
 
 ---
 
